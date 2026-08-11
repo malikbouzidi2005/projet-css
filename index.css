@@ -1,0 +1,22 @@
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+nav ul li {
+  display: inline;
+}
+h1 {
+  color: yellow;
+}
+p {
+  color: blue;
+  background-color: yellow;
+}
+.malik{
+    font-size: 70px;
+}
+#bow{
+    border-width: 1;
+    border-color: green;
+    border-style: double;
+}
